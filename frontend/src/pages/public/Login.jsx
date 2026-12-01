@@ -90,7 +90,7 @@ function Login() {
               onChange={handleChange}
               error={errors.email}
               placeholder="you@college.edu"
-              autoComplete="email"
+              autoComplete="username"
             />
 
             <FormField
